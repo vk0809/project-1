@@ -1,5 +1,5 @@
 resource "aws_security_group" "web_sg" {
-    name = "web-sg"
+    name = "terraform-web-sg"
 
     ingress {
         from_port   = 22
